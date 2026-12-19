@@ -1,77 +1,64 @@
 # Baraa Al-Haddad | Personal Portfolio
 
-A personal portfolio website showcasing my work, projects, and experience as a Flutter Developer and Software Engineer.
+Portfolio of **Baraa Al-Haddad**, Mobile Application Engineer. I build Flutter apps and AI agents.
 
 ## 🌐 Live Website
 
-[baraaelh.github.io](https://baraaelh.github.io)
+[baraaelh.github.io/profile](https://baraaelh.github.io/profile/)
 
 ## 📌 About the Project
 
-This portfolio is built using pure HTML and CSS, without JavaScript or external service dependencies.
+A single-page, bilingual (English / Arabic with RTL) portfolio. The whole homepage is one self-contained `index.html` file: styles, scripts and images are embedded in it. Each project also has its own case-study page.
 
-It includes a homepage and four dedicated project pages, presenting selected applications and development work.
+**Sections:** Hero, About, Journey, Flutter, AI agents, Projects, Field work, Teaching, Services, University, Skills, Contact.
 
 ## 🛠️ Technologies
 
-- HTML5
-- CSS3
-- Responsive Web Design
-- Google Fonts (locally hosted)
-- Local Images and Assets
+- HTML5, CSS3 (CSS variables, responsive layout)
+- Vanilla JavaScript (language toggle, project modals, lightbox, animations)
+- Three.js (3D hero ring, loaded from cdnjs)
+- Embedded images and icon, no build step
 
 ## 📂 Project Structure
 
 ```text
-portfolio/
+profile/
 │
-├── index.html
+├── index.html        # the whole homepage (self-contained)
 │
-├── work/
+├── work/             # case-study pages
 │   ├── rajeali.html
 │   ├── multicam.html
 │   ├── pharmacylink.html
-│   └── farah.html
+│   ├── farah.html
+│   └── ...
 │
-├── css/
-│   └── style.css
-│
-├── images/
-│   └── Project screenshots and profile images
-│
-├── fonts/
-│   └── Reem Kufi & IBM Plex Sans Arabic
+├── css/ fonts/ images/   # assets used by the case-study pages
 │
 └── README.md
 ```
 
 ## 🚀 Deployment
 
-This website is hosted using GitHub Pages.
+Hosted with GitHub Pages from the `profile` repository.
 
-To deploy your own version:
+1. Upload `index.html` to the repository root (same name, so it replaces the old one).
+2. Open **Settings → Pages**.
+3. Select **Deploy from a branch**, then `main` and `/ (root)`.
+4. The site is live at `https://baraaelh.github.io/profile/` after a minute or two.
 
-1. Create a repository named `Baraaelh.github.io`.
-2. Upload all project files and folders to the repository root.
-3. Open **Settings → Pages**.
-4. Select **Deploy from a branch**.
-5. Choose `main` and `/ (root)`.
-6. Click **Save**.
-
-Your website will be available at:
-
-`https://baraaelh.github.io`
+If an update does not show, open the page with `?v=2` or press `Ctrl+Shift+R`; GitHub Pages caches for a few minutes.
 
 ## 🎨 Customization
 
-- **Content:** Edit the relevant HTML files.
-- **Colors:** Modify the CSS variables or the `--c` custom property in the HTML files.
-- **Images:** Replace images inside the `images/` directory while keeping the same filenames.
-- **Fonts:** Local font files are stored in the `fonts/` directory.
+- **Content:** edit the text in `index.html`. Arabic text lives in the `data-ar` attributes.
+- **Colors:** change the CSS variables at the top of the `<style>` block.
+- **Images:** embedded as base64. To swap one, replace its `data:image/...` string.
+- **Language:** the EN / AR button in the navigation switches language and direction.
 
 ## 📄 License
 
-This project is intended to showcase my personal portfolio and development work.
+This project showcases my personal portfolio and development work.
 
 ---
 
